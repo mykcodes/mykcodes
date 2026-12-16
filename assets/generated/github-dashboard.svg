@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380"
-     data-version="2026-12-15T08:30:44Z"
-     data-hash="cc34e353"
-     data-build="5ad93f8">
+     data-version="2026-12-16T03:55:19Z"
+     data-hash="33327220"
+     data-build="d3abef0">
   <metadata>
-    <generated_at>2026-12-15T08:30:44Z</generated_at>
-    <data_hash>cc34e3538ae42f637c248ecf516c9ff4c8c58e153bc8e74534cb01d3b011c378</data_hash>
-    <data_hash_short>cc34e353</data_hash_short>
-    <build_sha>5ad93f8</build_sha>
-    <synced>15 DEC 2026 · 08:30 UTC</synced>
+    <generated_at>2026-12-16T03:55:19Z</generated_at>
+    <data_hash>33327220ddb1206b4e693118ac602039c4546d434c5d57506afabb1b24305fdd</data_hash>
+    <data_hash_short>33327220</data_hash_short>
+    <build_sha>d3abef0</build_sha>
+    <synced>16 DEC 2026 · 03:55 UTC</synced>
   </metadata>
   <defs>
     <linearGradient id="dash-bg" x1="0" y1="0" x2="880" y2="380">
@@ -87,35 +87,35 @@
 
 
   <!-- Area fill -->
-  <path d="M 56.0,298.7 C 86.5,298.7 86.5,304.0 116.9,304.0 C 147.4,304.0 147.4,307.2 177.8,307.2 C 208.3,307.2 208.3,307.2 238.8,307.2 C 269.2,307.2 269.2,320.0 299.7,320.0 C 330.2,320.0 330.2,320.0 360.6,320.0 C 391.1,320.0 391.1,313.6 421.5,313.6 C 452.0,313.6 452.0,313.6 482.5,313.6 C 512.9,313.6 512.9,313.6 543.4,313.6 C 573.8,313.6 573.8,313.6 604.3,313.6 C 634.8,313.6 634.8,313.6 665.2,313.6 C 695.7,313.6 695.7,288.0 726.2,288.0 C 756.6,288.0 756.6,280.0 787.1,280.0 C 817.5,280.0 817.5,266.7 848.0,266.7 L 848.0,320 L 56.0,320 Z" fill="url(#chart-fill)" opacity="0.9"/>
+  <path d="M 56.0,298.7 C 86.5,298.7 86.5,304.0 116.9,304.0 C 147.4,304.0 147.4,307.2 177.8,307.2 C 208.3,307.2 208.3,320.0 238.8,320.0 C 269.2,320.0 269.2,320.0 299.7,320.0 C 330.2,320.0 330.2,313.6 360.6,313.6 C 391.1,313.6 391.1,313.6 421.5,313.6 C 452.0,313.6 452.0,313.6 482.5,313.6 C 512.9,313.6 512.9,313.6 543.4,313.6 C 573.8,313.6 573.8,313.6 604.3,313.6 C 634.8,313.6 634.8,288.0 665.2,288.0 C 695.7,288.0 695.7,288.0 726.2,288.0 C 756.6,288.0 756.6,280.0 787.1,280.0 C 817.5,280.0 817.5,266.7 848.0,266.7 L 848.0,320 L 56.0,320 Z" fill="url(#chart-fill)" opacity="0.9"/>
 
   <!-- Line -->
-  <path d="M 56.0,298.7 C 86.5,298.7 86.5,304.0 116.9,304.0 C 147.4,304.0 147.4,307.2 177.8,307.2 C 208.3,307.2 208.3,307.2 238.8,307.2 C 269.2,307.2 269.2,320.0 299.7,320.0 C 330.2,320.0 330.2,320.0 360.6,320.0 C 391.1,320.0 391.1,313.6 421.5,313.6 C 452.0,313.6 452.0,313.6 482.5,313.6 C 512.9,313.6 512.9,313.6 543.4,313.6 C 573.8,313.6 573.8,313.6 604.3,313.6 C 634.8,313.6 634.8,313.6 665.2,313.6 C 695.7,313.6 695.7,288.0 726.2,288.0 C 756.6,288.0 756.6,280.0 787.1,280.0 C 817.5,280.0 817.5,266.7 848.0,266.7" fill="none" stroke="url(#chart-stroke)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 56.0,298.7 C 86.5,298.7 86.5,304.0 116.9,304.0 C 147.4,304.0 147.4,307.2 177.8,307.2 C 208.3,307.2 208.3,320.0 238.8,320.0 C 269.2,320.0 269.2,320.0 299.7,320.0 C 330.2,320.0 330.2,313.6 360.6,313.6 C 391.1,313.6 391.1,313.6 421.5,313.6 C 452.0,313.6 452.0,313.6 482.5,313.6 C 512.9,313.6 512.9,313.6 543.4,313.6 C 573.8,313.6 573.8,313.6 604.3,313.6 C 634.8,313.6 634.8,288.0 665.2,288.0 C 695.7,288.0 695.7,288.0 726.2,288.0 C 756.6,288.0 756.6,280.0 787.1,280.0 C 817.5,280.0 817.5,266.7 848.0,266.7" fill="none" stroke="url(#chart-stroke)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 
   <!-- Data point highlights -->
-  <circle cx="848.0" cy="266.7" r="2" fill="#64FFDA" opacity="0.6"/>
+  <circle cx="787.1" cy="280.0" r="2" fill="#64FFDA" opacity="0.6"/>
 
 
   <!-- Peak marker -->
-  <circle cx="848.0" cy="266.7" r="3.5" fill="#64FFDA" filter="url(#glow)" opacity="0.9"/>
-  <circle cx="848.0" cy="266.7" r="1.5" fill="#fff"/>
-  <text x="848.0" y="256.7" text-anchor="middle" fill="#64FFDA" font-family="'SF Mono',monospace" font-size="8" font-weight="600">5</text>
+  <circle cx="787.1" cy="280.0" r="3.5" fill="#64FFDA" filter="url(#glow)" opacity="0.9"/>
+  <circle cx="787.1" cy="280.0" r="1.5" fill="#fff"/>
+  <text x="787.1" y="270.0" text-anchor="middle" fill="#64FFDA" font-family="'SF Mono',monospace" font-size="8" font-weight="600">5</text>
 
   <!-- Day labels -->
-  <text x="56.0" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 2</text>
-  <text x="116.9" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 3</text>
-  <text x="177.8" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 4</text>
-  <text x="238.8" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 5</text>
-  <text x="299.7" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 6</text>
-  <text x="360.6" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 7</text>
-  <text x="421.5" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 8</text>
-  <text x="482.5" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 9</text>
-  <text x="543.4" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 10</text>
-  <text x="604.3" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 11</text>
-  <text x="665.2" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 12</text>
-  <text x="726.2" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 13</text>
-  <text x="787.1" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 14</text>
-  <text x="848.0" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 15</text>
+  <text x="56.0" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 3</text>
+  <text x="116.9" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 4</text>
+  <text x="177.8" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 5</text>
+  <text x="238.8" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 6</text>
+  <text x="299.7" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 7</text>
+  <text x="360.6" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 8</text>
+  <text x="421.5" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 9</text>
+  <text x="482.5" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 10</text>
+  <text x="543.4" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 11</text>
+  <text x="604.3" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 12</text>
+  <text x="665.2" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 13</text>
+  <text x="726.2" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 14</text>
+  <text x="787.1" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 15</text>
+  <text x="848.0" y="338" text-anchor="middle" fill="#484F58" font-family="'SF Mono',monospace" font-size="7.5" opacity="0.6">Dec 16</text>
 
 
   <!-- Bottom axis line -->
@@ -125,9 +125,9 @@
   <line x1="56" y1="160" x2="56" y2="320" stroke="#21262D" stroke-width="0.4" opacity="0.3"/>
 
   <!-- Freshness marker -->
-  <text x="24" y="366" fill="#484F58" font-family="'SF Mono',monospace" font-size="7" letter-spacing="1.5" opacity="0.35">SYNCED 15 DEC 2026 · 08:30 UTC</text>
+  <text x="24" y="366" fill="#484F58" font-family="'SF Mono',monospace" font-size="7" letter-spacing="1.5" opacity="0.35">SYNCED 16 DEC 2026 · 03:55 UTC</text>
 
   <!-- Sync commit marker -->
-  <text x="856" y="366" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="6.5" letter-spacing="0.5" opacity="0.2">DATA cc34e353 · BUILD 5ad93f8</text>
+  <text x="856" y="366" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="6.5" letter-spacing="0.5" opacity="0.2">DATA 33327220 · BUILD d3abef0</text>
 
 </svg>
