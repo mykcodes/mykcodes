@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="380" viewBox="0 0 880 380"
-     data-version="2026-12-17T20:38:22Z"
-     data-hash="7edf67e0"
-     data-build="cdc95bc">
+     data-version="2026-12-17T23:56:52Z"
+     data-hash="3ba8c018"
+     data-build="6441006">
   <metadata>
-    <generated_at>2026-12-17T20:38:22Z</generated_at>
-    <data_hash>7edf67e0c46bded73e573210bf7abba2bf94ec1eb671703595ffdef78bca774f</data_hash>
-    <data_hash_short>7edf67e0</data_hash_short>
-    <build_sha>cdc95bc</build_sha>
-    <synced>17 DEC 2026 · 20:38 UTC</synced>
+    <generated_at>2026-12-17T23:56:52Z</generated_at>
+    <data_hash>3ba8c01819a5d2cdd7d342b2ac03e75aeb3f33ff46a148010a3e66b5765a6286</data_hash>
+    <data_hash_short>3ba8c018</data_hash_short>
+    <build_sha>6441006</build_sha>
+    <synced>17 DEC 2026 · 23:56 UTC</synced>
   </metadata>
   <defs>
     <linearGradient id="dash-bg" x1="0" y1="0" x2="880" y2="380">
@@ -125,9 +125,9 @@
   <line x1="56" y1="160" x2="56" y2="320" stroke="#21262D" stroke-width="0.4" opacity="0.3"/>
 
   <!-- Freshness marker -->
-  <text x="24" y="366" fill="#484F58" font-family="'SF Mono',monospace" font-size="7" letter-spacing="1.5" opacity="0.35">SYNCED 17 DEC 2026 · 20:38 UTC</text>
+  <text x="24" y="366" fill="#484F58" font-family="'SF Mono',monospace" font-size="7" letter-spacing="1.5" opacity="0.35">SYNCED 17 DEC 2026 · 23:56 UTC</text>
 
   <!-- Sync commit marker -->
-  <text x="856" y="366" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="6.5" letter-spacing="0.5" opacity="0.2">DATA 7edf67e0 · BUILD cdc95bc</text>
+  <text x="856" y="366" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="6.5" letter-spacing="0.5" opacity="0.2">DATA 3ba8c018 · BUILD 6441006</text>
 
 </svg>
