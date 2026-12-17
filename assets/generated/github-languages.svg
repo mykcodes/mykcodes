@@ -16,14 +16,14 @@
   <!-- Segmented bar -->
   <rect x="24" y="58" width="832" height="12" rx="6" fill="#1C2128"/>
   <g clip-path="url(#bar-clip)">
-  <rect x="24.0" y="58" width="431.8" height="12" fill="#3572A5"/>
-  <rect x="455.8" y="58" width="128.1" height="12" fill="#DA5B0B"/>
-  <rect x="583.9" y="58" width="97.3" height="12" fill="#00B4AB"/>
-  <rect x="681.3" y="58" width="54.1" height="12" fill="#e34c26"/>
-  <rect x="735.4" y="58" width="47.4" height="12" fill="#3178c6"/>
-  <rect x="782.8" y="58" width="35.8" height="12" fill="#f1e05a"/>
-  <rect x="818.6" y="58" width="20.8" height="12" fill="#f34b7d"/>
-  <rect x="839.4" y="58" width="17.5" height="12" fill="#663399"/>
+  <rect x="24.0" y="58" width="495.9" height="12" fill="#3572A5"/>
+  <rect x="519.9" y="58" width="101.5" height="12" fill="#DA5B0B"/>
+  <rect x="621.4" y="58" width="77.4" height="12" fill="#00B4AB"/>
+  <rect x="698.8" y="58" width="44.9" height="12" fill="#e34c26"/>
+  <rect x="743.7" y="58" width="41.6" height="12" fill="#f1e05a"/>
+  <rect x="785.3" y="58" width="37.4" height="12" fill="#3178c6"/>
+  <rect x="822.7" y="58" width="18.3" height="12" fill="#663399"/>
+  <rect x="841.0" y="58" width="15.8" height="12" fill="#f34b7d"/>
   </g>
 
   <!-- Bar border -->
@@ -32,27 +32,27 @@
   <!-- Language list -->
   <circle cx="30.0" cy="101" r="4.5" fill="#3572A5"/>
   <text x="42.0" y="105" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">Python</text>
-  <text x="416.0" y="105" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">51.9%</text>
+  <text x="416.0" y="105" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">59.6%</text>
   <circle cx="30.0" cy="127" r="4.5" fill="#DA5B0B"/>
   <text x="42.0" y="131" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">Jupyter Notebook</text>
-  <text x="416.0" y="131" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">15.4%</text>
+  <text x="416.0" y="131" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">12.2%</text>
   <circle cx="30.0" cy="153" r="4.5" fill="#00B4AB"/>
   <text x="42.0" y="157" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">Dart</text>
-  <text x="416.0" y="157" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">11.7%</text>
+  <text x="416.0" y="157" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">9.3%</text>
   <circle cx="30.0" cy="179" r="4.5" fill="#e34c26"/>
   <text x="42.0" y="183" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">HTML</text>
-  <text x="416.0" y="183" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">6.5%</text>
-  <circle cx="446.0" cy="101" r="4.5" fill="#3178c6"/>
-  <text x="458.0" y="105" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">TypeScript</text>
-  <text x="832.0" y="105" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">5.7%</text>
-  <circle cx="446.0" cy="127" r="4.5" fill="#f1e05a"/>
-  <text x="458.0" y="131" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">JavaScript</text>
-  <text x="832.0" y="131" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">4.3%</text>
-  <circle cx="446.0" cy="153" r="4.5" fill="#f34b7d"/>
-  <text x="458.0" y="157" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">C++</text>
-  <text x="832.0" y="157" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">2.5%</text>
-  <circle cx="446.0" cy="179" r="4.5" fill="#663399"/>
-  <text x="458.0" y="183" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">CSS</text>
-  <text x="832.0" y="183" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">2.1%</text>
+  <text x="416.0" y="183" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">5.4%</text>
+  <circle cx="446.0" cy="101" r="4.5" fill="#f1e05a"/>
+  <text x="458.0" y="105" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">JavaScript</text>
+  <text x="832.0" y="105" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">5.0%</text>
+  <circle cx="446.0" cy="127" r="4.5" fill="#3178c6"/>
+  <text x="458.0" y="131" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">TypeScript</text>
+  <text x="832.0" y="131" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">4.5%</text>
+  <circle cx="446.0" cy="153" r="4.5" fill="#663399"/>
+  <text x="458.0" y="157" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">CSS</text>
+  <text x="832.0" y="157" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">2.2%</text>
+  <circle cx="446.0" cy="179" r="4.5" fill="#f34b7d"/>
+  <text x="458.0" y="183" fill="#8B949E" font-family="'SF Mono',monospace" font-size="10.5">C++</text>
+  <text x="832.0" y="183" text-anchor="end" fill="#484F58" font-family="'SF Mono',monospace" font-size="10">1.9%</text>
 
 </svg>
